@@ -14,7 +14,7 @@ GitHub: [@Colladin](https://github.com/Colladin)
 ## 📂 Estructura del repositorio
 
 ```text
-sri-diego/
+SRI/
 ├── UT1/          # Unidad de Trabajo 1
 ├── UT2/          # Unidad de Trabajo 2
 └── README.md     # Este archivo
