@@ -7,8 +7,6 @@
 | Empresa | Libreria el marcapaginas|
 | Dominio | marcapaginas.test|
 
-> Rellena los huecos y sustituye los textos entre `< >`. No cambies el orden de los apartados: es el mismo que el de la lista de cotejo.
-
 ## Plan de direcciones
 
 | Equipo | Hostname | MAC | Dirección IP | Cómo la obtiene |
